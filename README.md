@@ -163,7 +163,7 @@ If you plan to open this project to outside contributors, add these repo files:
 2. Run the project locally and reproduce the issue or feature
 3. Open a PR with a clear description, screenshots, and testing steps
 
-Recommended linters / tools:
+### Recommended linters / tools:
 
 - ESLint for JS code quality
 - Prettier for consistent formatting
