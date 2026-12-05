@@ -23,8 +23,6 @@ DriveMad is a lightweight, arcade‑style HTML5 racing game optimized for short,
 
 This README is designed to be visitor‑facing and client‑ready: it documents how to play, how to run the project locally, development guidance, project layout, performance notes, and recommended next steps to make the repository impressive to potential clients and employers.
 
---
-
 ## Table of Contents
 
 - Overview
@@ -38,8 +36,6 @@ This README is designed to be visitor‑facing and client‑ready: it documents 
 - Contributing & Code Quality
 - Roadmap & Changelog
 - License & Contact
-
---
 
 ## Overview
 
