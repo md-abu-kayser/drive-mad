@@ -197,6 +197,4 @@ Commercial licensing options and custom feature development are available upon r
 - Add gameplay demo assets (`assets/readme-banner.png`, `assets/demo.gif`) for improved preview
 - Introduce a minimal build setup using Vite and generate a production `dist/` folder
 - Add `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md` for open collaboration
-- Add additional badges (build status, demo link) to the README header
-
----
+- Add additional badges (build status, demo link) to the README.
