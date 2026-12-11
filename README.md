@@ -95,7 +95,7 @@ Notes:
 
 Currently there is no `package.json` detected in the repo. For modern development, I recommend adding a minimal Node toolchain. Example `package.json` scripts below can be adapted for your preferred bundler.
 
-Suggested quick setup (optional):
+### Suggested quick setup (optional):
 
 ```powershell
 npm init -y
@@ -145,7 +145,7 @@ js/
 - Defer or lazy‑load large assets (music, future levels) after the main menu.
 - Aim for stable 60 FPS: profile using browser devtools and optimize the game loop throttle.
 
-## Contributing & Code Quality
+### Contributing & Code Quality
 
 If you plan to open this project to outside contributors, add these repo files:
 
