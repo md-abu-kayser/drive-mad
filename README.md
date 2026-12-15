@@ -1,7 +1,5 @@
 # DriveMad - High‑Octane Arcade Racing
 
-<!-- MIT License -->
-
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 <!-- Demo Live Link -->
