@@ -9,6 +9,7 @@
 <!-- HTML & CSS -->
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 
 <!-- Languages & Web Standards -->
@@ -89,7 +90,7 @@ Notes:
 - If you later add a `dist/` folder (build output), serve `dist/` instead of the repository root.
 - Some browsers block autoplay for audio; click/tap once to unlock sound.
 
-## Development & Build (recommended)
+### Development & Build (recommended)
 
 Currently there is no `package.json` detected in the repo. For modern development, I recommend adding a minimal Node toolchain. Example `package.json` scripts below can be adapted for your preferred bundler.
 
