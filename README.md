@@ -13,7 +13,7 @@ A lightweight, browser-based arcade racing game built with HTML5, CSS3, and Java
   <img src="https://img.shields.io/badge/License-MIT-blue?style=flat" alt="MIT License">
 </p>---
 
-📌 Table of Contents
+## 📌 Table of Contents
 
 - "Overview" (#-overview)
 - "Live Demo" (#-live-demo)
@@ -31,7 +31,7 @@ A lightweight, browser-based arcade racing game built with HTML5, CSS3, and Java
 
 ---
 
-🎮 Overview
+## 🎮 Overview
 
 DriveMad is a browser-based arcade racing game designed to deliver a fast, accessible, and enjoyable driving experience.
 
@@ -41,7 +41,7 @@ The project focuses on arcade-style gameplay, responsive presentation, and strai
 
 Whether you are exploring browser-based game development or simply looking for an engaging racing experience, DriveMad offers a simple starting point.
 
-🌐 Live Demo
+## 🌐 Live Demo
 
 Experience the game directly in your browser:
 
@@ -51,7 +51,7 @@ No local installation is required to try the hosted version.
 
 ---
 
-✨ Features
+## ✨ Features
 
 - 🏎️ Arcade-style racing gameplay.
 - 🎮 Interactive driving experience.
@@ -66,7 +66,7 @@ Additional input methods, vehicles, and tracks depend on the functionality imple
 
 ---
 
-🕹️ Gameplay Controls
+## 🕹️ Gameplay Controls
 
 The following are the project's documented default control mappings.
 
@@ -83,7 +83,7 @@ Note: Actual control availability may depend on the current game implementation.
 
 ---
 
-🚀 Getting Started
+## 🚀 Getting Started
 
 Follow these steps to get a local copy of DriveMad running on your computer.
 
@@ -133,7 +133,7 @@ Tip: Using a local HTTP server can help avoid certain browser restrictions assoc
 
 ---
 
-📁 Project Structure
+## 📁 Project Structure
 
 The current repository is organized as follows:
 
@@ -162,7 +162,7 @@ File / Directory| Description
 
 ---
 
-🛠️ Technologies Used
+## 🛠️ Technologies Used
 
 DriveMad is built using standard web technologies:
 
@@ -180,7 +180,7 @@ Provides the application logic and interactive gameplay functionality.
 
 ---
 
-⚡ Performance & Optimization
+## ⚡ Performance & Optimization
 
 Here are some recommendations for maintaining and improving the project:
 
@@ -196,7 +196,7 @@ For more advanced development, a build tool such as Vite could be introduced in 
 
 ---
 
-🤝 Contributing
+## 🤝 Contributing
 
 Contributions, suggestions, bug reports, and improvements are welcome.
 
@@ -209,7 +209,7 @@ To contribute:
 5. Commit your changes with a descriptive commit message.
 6. Open a Pull Request with a clear explanation of your contribution.
 
-Example Workflow
+## Example Workflow
 
 git checkout -b feature/your-feature
 
@@ -224,7 +224,7 @@ git push origin feature/your-feature
 
 Then open a Pull Request against the repository's main branch.
 
-Contribution Guidelines
+### Contribution Guidelines
 
 - Keep changes focused and meaningful.
 - Follow the existing coding conventions.
@@ -235,7 +235,7 @@ Contribution Guidelines
 
 ---
 
-🗺️ Roadmap
+### 🗺️ Roadmap
 
 Potential improvements for future development:
 
@@ -252,7 +252,7 @@ Suggestions and community contributions are welcome.
 
 ---
 
-📄 License
+### 📄 License
 
 This project is distributed under the MIT License.
 
@@ -260,7 +260,7 @@ See the "LICENSE" (./LICENSE) file for more information.
 
 ---
 
-🙌 Acknowledgments
+### 🙌 Acknowledgments
 
 Thanks to everyone who explores, tests, contributes to, and supports open-source projects.
 
