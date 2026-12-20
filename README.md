@@ -1,4 +1,4 @@
-🏎️ DriveMad — High-Octane Arcade Racing
+🏎️ DriveMad - High-Octane Arcade Racing
 
 A lightweight, browser-based arcade racing game built with HTML5, CSS3, and JavaScript. Experience fast-paced racing gameplay, responsive controls, and an engaging driving experience directly in your browser.
 
@@ -28,8 +28,6 @@ A lightweight, browser-based arcade racing game built with HTML5, CSS3, and Java
 - "Roadmap" (#-roadmap)
 - "License" (#-license)
 - "Acknowledgments" (#-acknowledgments)
-
----
 
 ## 🎮 Overview
 
