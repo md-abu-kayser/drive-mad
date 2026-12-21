@@ -148,7 +148,7 @@ DriveMad/
     ├── script.js
     └── scripts.js
 
-Important Files
+### Important Files
 
 File / Directory| Description
 "index.html"| Main HTML entry point.
